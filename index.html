@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigel Sim</title>
+<meta name="description" content="Nigel Sim is a medical student at the National University of Singapore working on clinical AI and the policy around it.">
+<meta property="og:title" content="Nigel Sim">
+<meta property="og:description" content="Medical student at NUS working on clinical AI and the policy around it.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apply a saved theme before the page paints
+  try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a href="#work">Selected work</a>
+  <a href="#publications">Publications</a>
+  <a href="#education">Education and training</a>
+</nav>
+<main>
+  <header>
+    <img src="nigel-sim.jpg" alt="Nigel Sim" width="112" height="112">
+    <div>
+      <h1>Nigel Sim</h1>
+      <p>Medical student, National University of Singapore</p>
+    </div>
+  </header>
+
+  <section class="intro" aria-label="About">
+    <p>I’m a medical student at NUS Yong Loo Lin School of Medicine who’s deeply interested in the deployment and testing of clinical AI. Fundamentally, how can these tools help clinicians be better at treating patients, and how do we go about doing so safely?</p>
+    <p>I’m a researcher with the ARISE Network at Stanford and the AI Office of the National University Health System in Singapore.</p>
+    <p class="links"><a href="mailto:nigelsim@stanford.edu">nigelsim@stanford.edu</a> <a href="https://www.linkedin.com/in/nigelsjy/">LinkedIn</a></p>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <h3>Policy</h3>
+    <h4>How should clinical AI be governed?</h4>
+    <p>When human oversight makes care safer, and who is responsible when AI is wrong</p>
+
+    <h3>Selected projects</h3>
+    <h4>State of Clinical AI report</h4>
+    <p>Data visualization, editing, author support and website design, plus blog pieces that translate the research for a wider audience. <a href="https://www.arise-ai.org/report">Report website</a></p>
+    <h4>Cancer registry extraction</h4>
+    <p>Language models for kidney cancer records at National University Hospital, Department of Urology, Singapore. Accepted for presentation at EAU 2027 in Amsterdam</p>
+    <h4>CalSense</h4>
+    <p>AI that flags abnormal blood calcium so patients can be followed up sooner, with the NUHS Artificial Intelligence Office. It flagged over 1,600 patients from January to July 2023 and is now used at two Singapore hospitals. <a href="https://www.nuhsplus.edu.sg/article/how-calsense--is-enabling-earlier--smarter-clinical-care">About CalSense</a></p>
+    <h4>Language models in stepdown care in Singapore</h4>
+    <p>When patients move from hospital specialists back to primary care, their referral letters list what needs following up. We’re testing whether AI can find every task. Research team with National University Polyclinics, a group of public primary care clinics in Singapore</p>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <h3>Journal articles</h3>
+    <h4><a href="https://doi.org/10.1016/j.surg.2026.110604">Neck hematoma and hypocalcemia after thyroidectomy</a></h4>
+    <p><i>Surgery</i>, 2027</p>
+    <h4><a href="https://doi.org/10.1007/s00345-026-06924-x">Targeted prostate biopsies in the MRI era</a></h4>
+    <p><i>World Journal of Urology</i>, 2026</p>
+
+    <h3>Conference abstracts</h3>
+    <h4>Language models for reconstructing a renal cancer registry</h4>
+    <p>European Association of Urology, Amsterdam, 2027</p>
+    <h4>How many perilesional cores are enough in prostate biopsy?</h4>
+    <p>European Association of Urology, Amsterdam, 2027</p>
+    <h4><a href="https://doi.org/10.1097/01.JU.0001191468.48904.a0.29">Clinically insignificant prostate cancers should not be treated as benign disease</a></h4>
+    <p>American Urological Association, Washington DC, and Urofair, Singapore, 2026</p>
+    <h4>Robotic irreversible electroporation for localized prostate cancer</h4>
+    <p>Society of Urologic Oncology, San Diego, 2026</p>
+    <h4>ICU mortality and readmission in thyroid storm</h4>
+    <p>American Thyroid Association, Philadelphia, 2026</p>
+    <h4>Cognitive task load in surgical equipment procurement</h4>
+    <p>NUHS Scientific and Innovation Summit, Singapore, 2026</p>
+  </section>
+
+  <section id="education">
+    <h2>Education and training</h2>
+    <h3 class="item">NUS Yong Loo Lin School of Medicine</h3>
+    <p>MBBS, with Minor in Biomedical Informatics, 2023 to 2028</p>
+    <h3 class="item">Stanford University School of Medicine</h3>
+    <p>Visiting Researcher, April 2027</p>
+    <h3 class="item">Rush-MD Anderson Cancer Center, Chicago</h3>
+    <p>Clinical observership and research, Department of General Surgery, Division of Surgical Oncology, April 2026 to present</p>
+    <h3 class="item">NUS College</h3>
+    <p>Honours college, 2023 to 2028</p>
+  </section>
+
+  <footer>
+    <button class="theme" type="button" hidden>Dark mode</button>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
